@@ -258,5 +258,4 @@ Local development needs no settings. For a real server (or Docker later), set th
 | `static/fonts/` | Archivo, Inter and JetBrains Mono (OFL licensed, self-hosted) |
 | `mockup/dashboard.html` | The approved design mockup |
 | `samples/sample_members.csv` | A fake CSV showing the import format |
-| `PLAN.md` | Plan, data model and decisions |
 | `data/` | The database and backups (not in git) |
